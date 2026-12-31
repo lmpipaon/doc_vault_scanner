@@ -1,0 +1,21 @@
+Aplikazioaren izena:
+ScanOnly
+
+Deskribapen laburra (≤ 80 karaktere):
+PDF eskanerra eta OCR lokala hodeirik gabe. Pribatua, konturik eta iragarkirik gabe.
+
+Deskribapen osoa:
+
+Plaintext
+ScanOnly dokumentuak eskaneatzeko eta OCR lokalerako aplikazioa da, paperak digitalizatzeko pentsatua konturik, hodeiko biltegiratzerik edo kanpoko zerbitzaririk gabe.
+
+Zer egin dezakezun:
+- Dokumentuak eskaneatu eta PDFak gailuan bertan sortu.
+- Testua atera gailuko OCR bidez (ML Kit / Google Play Services).
+- Fitxategiak tokiko biltegian gorde eta antolatu.
+- Dokumentuak zuk berariaz aukeratzen duzunean soilik partekatu.
+- Interfazearen hizkuntza aldatu (gaztelania, ingelesa eta euskara).
+
+Pribatutasuna lehenik:
+Ez dago erregistrorik, harpidetzarik ezta iragarkirik ere. Eskaneatutako dokumentuak eta ateratako testua zure gailuan geratzen dira, eskuz partekatzen ez badituzu.
+Español (es-ES)

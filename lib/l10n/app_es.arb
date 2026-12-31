@@ -1,0 +1,19 @@
+{
+  "@@locale": "es",
+  "appTitle": "ScanOnly",
+  "appTagline": "Solo escáner. Local y discreto.",
+  "aboutSummary": "Sin cuentas, sin nube y sin anuncios. Tus documentos nunca salen de este dispositivo.",
+  "aboutSimplicity": "Diseñada para abrir, escanear y guardar en segundos, sin menús innecesarios.",
+  "aboutPrivacyNote": "El escáner y el OCR se ejecutan en el dispositivo (mediante Google Play Services). No se envían documentos a ningún servidor.",
+  "settingsTitle": "Ajustes",
+  "languageLabel": "Idioma",
+  "languageSystem": "Idioma del sistema",
+  "languageEs": "Español",
+  "languageEn": "English",
+  "languageEu": "Euskara",
+  "futureSettingsHint": "Aquí irán futuras opciones locales (exportación, OCR, etc.).",
+  "aboutTitle": "Acerca de",
+  "viewLicenses": "Licencias de código abierto",
+  "aboutDeveloper": "Desarrollador: Luis Pipaon (LPGaratzen)",
+  "aboutAiDisclosure": "Desarrollo asistido por IA. Todo el procesamiento se realiza en local."
+}

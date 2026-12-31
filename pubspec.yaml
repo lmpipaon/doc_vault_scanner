@@ -1,0 +1,27 @@
+name: doc_vault_scanner
+description: "Discreet local-only document scanner with on-device OCR."
+publish_to: 'none'
+version: 1.0.0+20261231
+
+environment:
+  sdk: ^3.14.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  cupertino_icons: ^2.0.0
+  path_provider: ^2.1.7
+  path: ^1.9.1
+  share_plus: ^13.3.1
+  google_mlkit_text_recognition: ^1.0.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  generate: true

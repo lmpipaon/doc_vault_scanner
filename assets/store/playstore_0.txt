@@ -1,0 +1,22 @@
+App name: ScanOnly
+
+
+
+Short description (≤ 80 chars): Local PDF scanner & OCR with no cloud. Private, no accounts, no ads.
+
+
+
+
+Full description:
+
+ScanOnly is a local document scanner and OCR app designed to digitize paperwork without accounts, cloud storage, or external servers.
+
+What you can do:
+• Scan documents and generate PDFs on your device.
+• Extract text with on-device OCR (ML Kit / Google Play Services).
+• Store and organize files in local storage.
+• Share documents only when you explicitly choose to.
+• Switch the interface language (Spanish, English, and Basque).
+
+Privacy first:
+No sign-up, no subscriptions, and no ads. Your scanned documents and extracted text stay on your device unless you share them manually.

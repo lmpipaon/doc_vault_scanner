@@ -1,0 +1,19 @@
+{
+  "@@locale": "eu",
+  "appTitle": "ScanOnly",
+  "appTagline": "Eskanerra besterik ez. Lokala eta diskretua.",
+  "aboutSummary": "Konturik gabe, hodeirik gabe eta iragarkirik gabe. Zure dokumentuak ez dira gailu honetatik ateratzen.",
+  "aboutSimplicity": "Segundotan ireki, eskaneatu eta gordetzeko egina, alferrikako menurik gabe.",
+  "aboutPrivacyNote": "Eskanerra eta OCRa gailuan bertan egiten dira (Google Play Services bidez). Ez da dokumenturik zerbitzarira igotzen.",
+  "settingsTitle": "Ezarpenak",
+  "languageLabel": "Hizkuntza",
+  "languageSystem": "Sistemaren hizkuntza",
+  "languageEs": "Español",
+  "languageEn": "English",
+  "languageEu": "Euskara",
+  "futureSettingsHint": "Etorkizuneko aukera lokalak (esportazioa, OCRa, etab.) hemen joango dira.",
+  "aboutTitle": "Honi buruz",
+  "viewLicenses": "Kode irekiko lizentziak",
+  "aboutDeveloper": "Garatzailea: Luis Pipaon (LPGaratzen)",
+  "aboutAiDisclosure": "AA bidez lagundutako garapena. Prozesamendu guztia lokalean egiten da."
+}
